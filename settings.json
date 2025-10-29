@@ -1,0 +1,17 @@
+{
+    "vim.vimrc.enable": true,
+    "vim.handleKeys": {
+        "<C-d>": false,
+        "<C-a>": false,
+        "<C-e>": false,
+        "<C-p>": false,
+        "<C-n>": false,
+        "<C-b>": false,
+        "<C-f>": false,
+        "<C-k>": false,
+    },
+    "vim.autoSwitchInputMethod.enable": true,
+    "vim.autoSwitchInputMethod.defaultIM": "com.apple.keylayout.ABC",
+    "vim.autoSwitchInputMethod.obtainIMCmd": "/opt/homebrew/bin/im-select",
+    "vim.autoSwitchInputMethod.switchIMCmd": "/opt/homebrew/bin/im-select {im}",
+}
